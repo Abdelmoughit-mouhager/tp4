@@ -1,0 +1,19 @@
+
+body {
+   background-color: #0b0202;
+   color: #f8f2f2;
+   font-family: system-ui, sans-serif;
+   display: flex;
+   justify-content: center;
+}
+.countdown {
+   font-size: 70px;
+   font-weight: 700;
+   padding: 30px;
+   background-color: #0d1839;
+   border: 4px solid #f8f2f2;
+   border-radius: 10px;
+   align-items: center;
+   position: relative;
+   top: 25%;
+}
